@@ -1,4 +1,4 @@
-/* Spanish text preserved from the group’s supplied research. English is a separate translation. */
+/* Group research; English is a separate translation. */
 window.RESEARCH_COPY = {
   "es": {
     "introHeading": "Introduccion:",
@@ -6,7 +6,7 @@ window.RESEARCH_COPY = {
     "intro": "En este proyecto investigamos dónde aparece el español en los espacios públicos de San Luis Obispo. También queremos enfocarnos en las funciones que cumple el español. Observaremos distintas partes de San Luis Obispo, incluyendo el centro y otros barrios. En los ejemplos que recopilamos, descubrimos que el español en San Luis Obispo aparece principalmente en nombres de calles y menos en otros mensajes como para traducir. Esta observación inicial nos lleva a comparar sus funciones en la señalización vial y comercial.",
     "title": "Investigacion:",
     "numbersHeading": "Los numeros:",
-    "numbers": "[https://data.census.gov/table/ACSST5Y2024.S1601?q=San+Luis+Obispo+CCD,+San+Luis+Obispo+County,+California](https://data.census.gov/table/ACSST5Y2024.S1601?q=San+Luis+Obispo+CCD,+San+Luis+Obispo+County,+California) \n- En los datos del U.S. Census sobre San Luis Obispo CCD (que se enfoca en la ciudad de San Luis Obispo y no en el condado), un estimado del 11.1% de la población de San Luis Obispo habla el español en casa. Esto es 7,000 personas.",
+    "numbers": "[https://data.census.gov/table/ACSST5Y2024.S1601?q=San+Luis+Obispo+CCD,+San+Luis+Obispo+County,+California](https://data.census.gov/table/ACSST5Y2024.S1601?q=San+Luis+Obispo+CCD,+San+Luis+Obispo+County,+California) \nEn los datos del U.S. Census sobre San Luis Obispo CCD (que se enfoca en la ciudad de San Luis Obispo y no en el condado), un estimado del 11.1% de la población de San Luis Obispo habla el español en casa. Esto es 7,000 personas.",
     "sections": [
       {
         "id": "research-visibility",
@@ -51,7 +51,7 @@ window.RESEARCH_COPY = {
     "intro": "In this project, we investigate where Spanish appears in the public spaces of San Luis Obispo. We also want to focus on the functions Spanish serves. We will observe different parts of San Luis Obispo, including downtown and other neighborhoods. In the examples we collected, we discovered that Spanish in San Luis Obispo appears mainly in street names and less in other messages, such as translations. This initial observation leads us to compare its functions in road and commercial signage.",
     "title": "Research:",
     "numbersHeading": "The numbers:",
-    "numbers": "[https://data.census.gov/table/ACSST5Y2024.S1601?q=San+Luis+Obispo+CCD,+San+Luis+Obispo+County,+California](https://data.census.gov/table/ACSST5Y2024.S1601?q=San+Luis+Obispo+CCD,+San+Luis+Obispo+County,+California)\n- In the U.S. Census data on San Luis Obispo CCD (which focuses on the city of San Luis Obispo and not the county), an estimated 11.1% of the population of San Luis Obispo speaks Spanish at home. This is 7,000 people.",
+    "numbers": "[https://data.census.gov/table/ACSST5Y2024.S1601?q=San+Luis+Obispo+CCD,+San+Luis+Obispo+County,+California](https://data.census.gov/table/ACSST5Y2024.S1601?q=San+Luis+Obispo+CCD,+San+Luis+Obispo+County,+California)\nIn the U.S. Census data on San Luis Obispo CCD (which focuses on the city of San Luis Obispo and not the county), an estimated 11.1% of the population of San Luis Obispo speaks Spanish at home. This is 7,000 people.",
     "sections": [
       {
         "id": "research-visibility",
