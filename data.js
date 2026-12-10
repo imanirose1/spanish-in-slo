@@ -1,4 +1,4 @@
-// Group entry text, translations, and purposes; verified map locations.
+// Group entry text, translations, and purposes; mapped locations.
 window.PROJECT_DATA = {
   "signs": [
     {
@@ -29,7 +29,10 @@ window.PROJECT_DATA = {
       "locationEn": "Bathroom at 1901 Marketplace, Cal Poly campus",
       "type": "sign",
       "category": "public",
-      "coordinates": null,
+      "coordinates": [
+        35.2995916667,
+        -120.6592333333
+      ],
       "photo": "assets/collection/lavarse-las-manos.jpeg",
       "photoAlt": "¡Lávese las manos!",
       "purpose": "Aviso en un baño de 1901 Marketplace en Cal Poly que recuerda mantener una buena higiene. Es un ejemplo de traducción.",
@@ -44,7 +47,10 @@ window.PROJECT_DATA = {
       "locationEn": "Orfalea College of Business, Cal Poly",
       "type": "sign",
       "category": "public",
-      "coordinates": null,
+      "coordinates": [
+        35.30005,
+        -120.6649638889
+      ],
       "photo": "assets/collection/sembrando-raices.jpeg",
       "photoAlt": "Sembrando raíces",
       "purpose": "Un cartel para una reunión de la Cal Poly Latinx Business Association (LBSA).",
@@ -59,7 +65,10 @@ window.PROJECT_DATA = {
       "locationEn": "Union Plaza, Cal Poly campus",
       "type": "sign",
       "category": "public",
-      "coordinates": null,
+      "coordinates": [
+        35.2998055556,
+        -120.65905
+      ],
       "photo": "assets/collection/equipo-de-debate.jpeg",
       "photoAlt": "Equipo de debate",
       "purpose": "Una pancarta para dar a conocer el equipo de debate de Cal Poly.",
@@ -74,7 +83,10 @@ window.PROJECT_DATA = {
       "locationEn": "Outside the Bailey building, Cal Poly campus",
       "type": "sign",
       "category": "public",
-      "coordinates": null,
+      "coordinates": [
+        35.3011472222,
+        -120.6590805556
+      ],
       "photo": "assets/collection/bailey.jpeg",
       "photoAlt": "Bienvenidos a la Facultad Bailey",
       "purpose": "Letrero de bienvenida a la facultad Bailey en el campus de Cal Poly.",

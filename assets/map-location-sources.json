@@ -265,5 +265,35 @@
       }
     }
   },
-  "pending": []
+  "pending": [],
+  "campus": {
+    "lavarse-las-manos": {
+      "coordinates": [
+        35.2995916667,
+        -120.6592333333
+      ],
+      "source": "Location described by the group; coordinates from embedded GPS in the supplied photograph."
+    },
+    "sembrando-raices": {
+      "coordinates": [
+        35.30005,
+        -120.6649638889
+      ],
+      "source": "Location described by the group; coordinates from embedded GPS in the supplied photograph."
+    },
+    "equipo-de-debate": {
+      "coordinates": [
+        35.2998055556,
+        -120.65905
+      ],
+      "source": "Location described by the group; coordinates from embedded GPS in the supplied photograph."
+    },
+    "bailey": {
+      "coordinates": [
+        35.3011472222,
+        -120.6590805556
+      ],
+      "source": "Location described by the group; coordinates from embedded GPS in the supplied photograph."
+    }
+  }
 }
