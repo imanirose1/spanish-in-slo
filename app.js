@@ -22,13 +22,13 @@ function censusPanel(){const es=lang==='es',url='https://data.census.gov/table/A
 const approvedMethods = {
   "es": [
     "Queríamos observar dónde está el español en San Luis Obispo y por qué. Del 8 de noviembre al 9 de diciembre de 2026, buscamos ejemplos en los barrios, el campus de Cal Poly, el centro y otros lugares. Encontramos estos ejemplos durante nuestras actividades cotidianas e incluimos todo el español que notamos durante este período.",
-    "Tomamos fotos y registramos las ubicaciones para después incluir una traducción. También incluimos algunos ejemplos sin fotografía.",
+    "Tomamos fotos y registramos las ubicaciones para después incluir una traducción. Algunos ejemplos no tienen foto porque los vimos mientras íbamos en carro.",
     "Observamos dónde se usa el español y qué función cumple. Nos preguntamos si su presencia principalmente en nombres de calles podría indicar que San Luis Obispo no ofrece suficiente información para las personas hispanohablantes. Por eso, buscamos dónde hay traducciones y dónde el español tiene un uso más simbólico o comercial.",
     "Usamos las lecturas académicas y los datos del censo para guiar nuestra investigación y entender los ejemplos que encontramos. Una dificultad fue encontrar español en los espacios públicos, algo que no esperábamos."
   ],
   "en": [
     "We wanted to observe where Spanish appears in San Luis Obispo and why. From November 8 to December 9, 2026, we looked for examples in neighborhoods, on the Cal Poly campus, downtown, and in other places. We found these examples during our everyday activities and included all the Spanish we noticed during this period.",
-    "We took photos and recorded the locations so we could include a translation afterward. We also included some examples without photographs.",
+    "We took photos and recorded the locations so we could include a translation afterward. Some examples do not have photographs because we observed them while traveling by car.",
     "We observed where Spanish is used and what function it serves. We asked whether its presence mainly in street names could indicate that San Luis Obispo does not offer enough information for Spanish speakers. For that reason, we looked for places with translations and places where Spanish has a more symbolic or commercial use.",
     "We used academic readings and Census data to guide our research and understand the examples we found. One difficulty was finding Spanish in public spaces, something we did not expect."
   ]

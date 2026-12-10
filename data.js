@@ -1,4 +1,4 @@
-// Group entry text; mapped street routes and verified business addresses.
+// Group entry text, translations, and purposes; verified map locations.
 window.PROJECT_DATA = {
   "signs": [
     {
@@ -17,14 +17,14 @@ window.PROJECT_DATA = {
       "photo": null,
       "photoAlt": "corazon cafe",
       "locationSource": "https://www.corazoncafeslo.com/",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de restaurante.",
+      "purposeEn": "Restaurant name"
     },
     {
       "id": "lavarse-las-manos",
       "title": "¡Lávese las manos!",
       "text": "¡Lávese las manos!",
-      "translation": "",
+      "translation": "Wash your hands!",
       "location": "Baño de 1901 Marketplace, campus de Cal Poly",
       "locationEn": "Bathroom at 1901 Marketplace, Cal Poly campus",
       "type": "sign",
@@ -32,14 +32,14 @@ window.PROJECT_DATA = {
       "coordinates": null,
       "photo": "assets/collection/lavarse-las-manos.jpeg",
       "photoAlt": "¡Lávese las manos!",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Aviso en un baño de 1901 Marketplace en Cal Poly que recuerda mantener una buena higiene. Es un ejemplo de traducción.",
+      "purposeEn": "Bathroom posting in 1901 Marketplace at Cal Poly, reminding people to practice clean hygiene. This was an example of translation."
     },
     {
       "id": "sembrando-raices",
       "title": "Sembrando raíces",
       "text": "Sembrando raíces",
-      "translation": "",
+      "translation": "Planting roots",
       "location": "Orfalea College of Business, Cal Poly",
       "locationEn": "Orfalea College of Business, Cal Poly",
       "type": "sign",
@@ -47,14 +47,14 @@ window.PROJECT_DATA = {
       "coordinates": null,
       "photo": "assets/collection/sembrando-raices.jpeg",
       "photoAlt": "Sembrando raíces",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Un cartel para una reunión de la Cal Poly Latinx Business Association (LBSA).",
+      "purposeEn": "A poster for the meeting of the Cal Poly Latinx Business Association (LBSA)."
     },
     {
       "id": "equipo-de-debate",
       "title": "Equipo de debate",
       "text": "Equipo de debate",
-      "translation": "",
+      "translation": "Debate team",
       "location": "Union Plaza, campus de Cal Poly",
       "locationEn": "Union Plaza, Cal Poly campus",
       "type": "sign",
@@ -62,14 +62,14 @@ window.PROJECT_DATA = {
       "coordinates": null,
       "photo": "assets/collection/equipo-de-debate.jpeg",
       "photoAlt": "Equipo de debate",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Una pancarta para dar a conocer el equipo de debate de Cal Poly.",
+      "purposeEn": "Banner to raise awareness for the debate team at Cal Poly."
     },
     {
       "id": "bailey",
       "title": "Bienvenidos a la Facultad Bailey",
       "text": "Bienvenidos a la Facultad Bailey",
-      "translation": "",
+      "translation": "Welcome to the Bailey faculty",
       "location": "Fuera del edificio Bailey, campus de Cal Poly",
       "locationEn": "Outside the Bailey building, Cal Poly campus",
       "type": "sign",
@@ -77,8 +77,8 @@ window.PROJECT_DATA = {
       "coordinates": null,
       "photo": "assets/collection/bailey.jpeg",
       "photoAlt": "Bienvenidos a la Facultad Bailey",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Letrero de bienvenida a la facultad Bailey en el campus de Cal Poly.",
+      "purposeEn": "Welcome sign for faculty of Bailey on the Cal Poly campus."
     },
     {
       "id": "la-esquina-taqueria",
@@ -96,14 +96,14 @@ window.PROJECT_DATA = {
       "photo": "assets/collection/la-esquina.jpeg",
       "photoAlt": "La Esquina Taqueria",
       "locationSource": "https://laesquinaslo.com/contact/",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de restaurante.",
+      "purposeEn": "Restaurant name"
     },
     {
       "id": "cucina",
       "title": "Cucina — Kitchens & Baths",
       "text": "Cucina — Kitchens & Baths",
-      "translation": "",
+      "translation": "Kitchen",
       "location": "2322 Broad Street, San Luis Obispo",
       "locationEn": "2322 Broad Street, San Luis Obispo",
       "type": "sign",
@@ -115,14 +115,14 @@ window.PROJECT_DATA = {
       "photo": "assets/collection/cucina.jpeg",
       "photoAlt": "Cucina — Kitchens & Baths",
       "locationSource": "https://www.cucinakitchens.com/",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de negocio.",
+      "purposeEn": "Business name"
     },
     {
       "id": "noche-buena",
       "title": "Noche Buena",
       "text": "NOCHE BUENA",
-      "translation": "",
+      "translation": "Good night",
       "location": "Junto a Lure Fish House, en el centro de SLO",
       "locationEn": "Next to Lure Fish House in downtown SLO",
       "type": "sign",
@@ -130,14 +130,14 @@ window.PROJECT_DATA = {
       "coordinates": null,
       "photo": "assets/collection/noche-buena.png",
       "photoAlt": "NOCHE BUENA",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Una pancarta en el centro de San Luis Obispo que anuncia actividades de Navidad.",
+      "purposeEn": "A banner in Downtown San Luis Obispo advertising Christmas activities."
     },
     {
       "id": "buen-dia-shop",
       "title": "Buen Día",
       "text": "Buen Día",
-      "translation": "",
+      "translation": "Good day",
       "location": "790 Higuera Street, San Luis Obispo",
       "locationEn": "790 Higuera Street, San Luis Obispo",
       "type": "sign",
@@ -149,14 +149,14 @@ window.PROJECT_DATA = {
       "photo": "assets/collection/buen-dia.jpeg",
       "photoAlt": "Buen Día",
       "locationSource": "https://buendiadesign.com/pages/flagship-store-buen-dia-san-luis-obispo",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de negocio.",
+      "purposeEn": "Business name"
     },
     {
       "id": "buen-dia-coffee",
       "title": "Buen Día",
       "text": "Buen Día",
-      "translation": "",
+      "translation": "Good day",
       "location": "570 Higuera Street, Suite 190, San Luis Obispo",
       "locationEn": "570 Higuera Street, Suite 190, San Luis Obispo",
       "type": "sign",
@@ -168,8 +168,8 @@ window.PROJECT_DATA = {
       "photo": null,
       "photoAlt": "buen dia",
       "locationSource": "https://buendiadesign.com/pages/buen-dia-coffee-shop-san-luis-obispo",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de restaurante.",
+      "purposeEn": "Restaurant name"
     }
   ],
   "streets": [
@@ -736,8 +736,8 @@ window.PROJECT_DATA = {
       ],
       "photo": "assets/collection/santa-rosa.jpeg",
       "photoAlt": "Santa Rosa Street",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de calle.",
+      "purposeEn": "Street name"
     },
     {
       "id": "el-capitan",
@@ -762,8 +762,8 @@ window.PROJECT_DATA = {
       ],
       "photo": null,
       "photoAlt": "El Capitan Way",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de calle.",
+      "purposeEn": "Street name"
     },
     {
       "id": "calle-del-caminos",
@@ -806,8 +806,8 @@ window.PROJECT_DATA = {
       ],
       "photo": null,
       "photoAlt": "calle del caminos",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de calle.",
+      "purposeEn": "Street name"
     },
     {
       "id": "manzanita",
@@ -956,8 +956,8 @@ window.PROJECT_DATA = {
       ],
       "photo": null,
       "photoAlt": "Manzanita Way",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de calle.",
+      "purposeEn": "Street name"
     },
     {
       "id": "conejo",
@@ -986,8 +986,8 @@ window.PROJECT_DATA = {
       ],
       "photo": null,
       "photoAlt": "Conejo Avenue",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de calle.",
+      "purposeEn": "Street name"
     },
     {
       "id": "alta",
@@ -1060,8 +1060,8 @@ window.PROJECT_DATA = {
       ],
       "photo": null,
       "photoAlt": "Alta Street",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de calle.",
+      "purposeEn": "Street name"
     },
     {
       "id": "buena-vista",
@@ -1998,8 +1998,8 @@ window.PROJECT_DATA = {
       ],
       "photo": null,
       "photoAlt": "Buena Vista Avenue",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de calle.",
+      "purposeEn": "Street name"
     },
     {
       "id": "casa",
@@ -2040,8 +2040,8 @@ window.PROJECT_DATA = {
       ],
       "photo": null,
       "photoAlt": "Casa Street",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de calle.",
+      "purposeEn": "Street name"
     },
     {
       "id": "del-norte",
@@ -2146,8 +2146,8 @@ window.PROJECT_DATA = {
       ],
       "photo": null,
       "photoAlt": "Del norte way",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de calle.",
+      "purposeEn": "Street name"
     },
     {
       "id": "del-mar",
@@ -2180,8 +2180,8 @@ window.PROJECT_DATA = {
       ],
       "photo": null,
       "photoAlt": "del mar court",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de calle.",
+      "purposeEn": "Street name"
     },
     {
       "id": "del-sur",
@@ -2286,8 +2286,8 @@ window.PROJECT_DATA = {
       ],
       "photo": null,
       "photoAlt": "del sur way",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de calle.",
+      "purposeEn": "Street name"
     },
     {
       "id": "hermosa",
@@ -2400,8 +2400,8 @@ window.PROJECT_DATA = {
       ],
       "photo": null,
       "photoAlt": "hermosa way",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de calle.",
+      "purposeEn": "Street name"
     },
     {
       "id": "pasatiempo",
@@ -2486,8 +2486,8 @@ window.PROJECT_DATA = {
       ],
       "photo": null,
       "photoAlt": "pasatiempo drive",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de calle.",
+      "purposeEn": "Street name"
     },
     {
       "id": "rancho",
@@ -2532,8 +2532,8 @@ window.PROJECT_DATA = {
       ],
       "photo": null,
       "photoAlt": "rancho drive",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de calle.",
+      "purposeEn": "Street name"
     },
     {
       "id": "higuera",
@@ -3084,8 +3084,8 @@ window.PROJECT_DATA = {
       ],
       "photo": "assets/collection/higuera.jpeg",
       "photoAlt": "Higuera Street",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de calle.",
+      "purposeEn": "Street name"
     },
     {
       "id": "chorro",
@@ -3392,14 +3392,14 @@ window.PROJECT_DATA = {
       ],
       "photo": null,
       "photoAlt": "chorro street",
-      "purpose": "",
-      "purposeEn": ""
+      "purpose": "Nombre de calle.",
+      "purposeEn": "Street name"
     },
     {
       "id": "osos",
-      "title": "Osos",
-      "text": "Osos",
-      "translation": "",
+      "title": "Osos Street",
+      "text": "Osos Street",
+      "translation": "Bears",
       "location": "",
       "locationEn": "",
       "type": "street",
@@ -3495,17 +3495,17 @@ window.PROJECT_DATA = {
         ]
       ],
       "photo": "assets/collection/osos.jpeg",
-      "photoAlt": "osos",
-      "purpose": "",
-      "purposeEn": ""
+      "photoAlt": "Osos Street",
+      "purpose": "Nombre de calle.",
+      "purposeEn": "Street name"
     },
     {
       "id": "la-entrada",
       "title": "La Entrada Avenue",
       "text": "La Entrada Avenue",
-      "translation": "",
-      "purpose": "",
-      "purposeEn": "",
+      "translation": "The entryway avenue",
+      "purpose": "Nombre de calle.",
+      "purposeEn": "Street name",
       "location": "San Luis Obispo",
       "locationEn": "San Luis Obispo",
       "type": "street",
@@ -3607,9 +3607,9 @@ window.PROJECT_DATA = {
       "id": "verde",
       "title": "Verde Drive",
       "text": "Verde Drive",
-      "translation": "",
-      "purpose": "",
-      "purposeEn": "",
+      "translation": "Green drive",
+      "purpose": "Nombre de calle.",
+      "purposeEn": "Street name",
       "location": "San Luis Obispo",
       "locationEn": "San Luis Obispo",
       "type": "street",
