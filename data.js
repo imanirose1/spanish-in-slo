@@ -93,8 +93,8 @@ window.PROJECT_DATA = {
         35.278362904339,
         -120.666183466402
       ],
-      "photo": null,
-      "photoAlt": "Taquería — nombre pendiente",
+      "photo": "assets/collection/la-esquina.jpeg",
+      "photoAlt": "La Esquina Taqueria",
       "locationSource": "https://laesquinaslo.com/contact/",
       "purpose": "",
       "purposeEn": ""
@@ -146,8 +146,8 @@ window.PROJECT_DATA = {
         35.279901444577,
         -120.663175620447
       ],
-      "photo": null,
-      "photoAlt": "buen dia",
+      "photo": "assets/collection/buen-dia.jpeg",
+      "photoAlt": "Buen Día",
       "locationSource": "https://buendiadesign.com/pages/flagship-store-buen-dia-san-luis-obispo",
       "purpose": "",
       "purposeEn": ""
@@ -3498,6 +3498,140 @@ window.PROJECT_DATA = {
       "photoAlt": "osos",
       "purpose": "",
       "purposeEn": ""
+    },
+    {
+      "id": "la-entrada",
+      "title": "La Entrada Avenue",
+      "text": "La Entrada Avenue",
+      "translation": "",
+      "purpose": "",
+      "purposeEn": "",
+      "location": "San Luis Obispo",
+      "locationEn": "San Luis Obispo",
+      "type": "street",
+      "category": "street",
+      "coordinates": [
+        [
+          [
+            35.2895122,
+            -120.6818107
+          ],
+          [
+            35.2898423,
+            -120.6819754
+          ],
+          [
+            35.2903312,
+            -120.6822181
+          ],
+          [
+            35.2905523,
+            -120.6823381
+          ],
+          [
+            35.290847,
+            -120.6825222
+          ],
+          [
+            35.2913238,
+            -120.6828526
+          ],
+          [
+            35.2914782,
+            -120.6829827
+          ],
+          [
+            35.2916106,
+            -120.6832413
+          ],
+          [
+            35.2916401,
+            -120.6832863
+          ],
+          [
+            35.2916776,
+            -120.6833205
+          ],
+          [
+            35.2917211,
+            -120.6833425
+          ],
+          [
+            35.2917677,
+            -120.6833509
+          ],
+          [
+            35.2918146,
+            -120.683347
+          ]
+        ],
+        [
+          [
+            35.2918146,
+            -120.683347
+          ],
+          [
+            35.2919603,
+            -120.6833077
+          ],
+          [
+            35.2926745,
+            -120.6831193
+          ],
+          [
+            35.2927992,
+            -120.6830876
+          ],
+          [
+            35.2928925,
+            -120.6830728
+          ],
+          [
+            35.2930319,
+            -120.6830635
+          ],
+          [
+            35.2933886,
+            -120.6830642
+          ],
+          [
+            35.2941415,
+            -120.6830626
+          ]
+        ]
+      ],
+      "photo": null,
+      "photoAlt": "La Entrada Avenue"
+    },
+    {
+      "id": "verde",
+      "title": "Verde Drive",
+      "text": "Verde Drive",
+      "translation": "",
+      "purpose": "",
+      "purposeEn": "",
+      "location": "San Luis Obispo",
+      "locationEn": "San Luis Obispo",
+      "type": "street",
+      "category": "street",
+      "coordinates": [
+        [
+          [
+            35.2913259,
+            -120.6764149
+          ],
+          [
+            35.2928876,
+            -120.676412
+          ],
+          [
+            35.2932281,
+            -120.6764145
+          ]
+        ]
+      ],
+      "photo": null,
+      "photoAlt": "Verde Drive"
     }
   ]
 };

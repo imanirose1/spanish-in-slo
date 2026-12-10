@@ -136,6 +136,21 @@
       ],
       "name": "Osos",
       "type": "St"
+    },
+    "la-entrada": {
+      "featureIds": [
+        523,
+        608
+      ],
+      "name": "La Entrada",
+      "type": "Ave"
+    },
+    "verde": {
+      "featureIds": [
+        453
+      ],
+      "name": "Verde",
+      "type": "Dr"
     }
   },
   "businesses": {
