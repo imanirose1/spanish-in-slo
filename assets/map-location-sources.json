@@ -1,0 +1,254 @@
+{
+  "streetSource": "https://services.arcgis.com/yygmGNIVQrHqSELP/ArcGIS/rest/services/SLOStreetCenterlines/FeatureServer/1",
+  "geocoder": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer",
+  "streets": {
+    "santa-rosa": {
+      "featureIds": [
+        784,
+        1053,
+        1114
+      ],
+      "name": "Santa Rosa",
+      "type": "St"
+    },
+    "el-capitan": {
+      "featureIds": [
+        386
+      ],
+      "name": "El Capitan",
+      "type": "Wy"
+    },
+    "calle-del-caminos": {
+      "featureIds": [
+        592,
+        593
+      ],
+      "name": "Del Caminos",
+      "type": " "
+    },
+    "manzanita": {
+      "featureIds": [
+        675,
+        676,
+        677
+      ],
+      "name": "Manzanita",
+      "type": "Wy"
+    },
+    "conejo": {
+      "featureIds": [
+        288
+      ],
+      "name": "Conejo",
+      "type": "Ave"
+    },
+    "alta": {
+      "featureIds": [
+        261
+      ],
+      "name": "Alta",
+      "type": "St"
+    },
+    "buena-vista": {
+      "featureIds": [
+        919,
+        925,
+        927,
+        929,
+        1100
+      ],
+      "name": "Buena Vista",
+      "type": "Ave"
+    },
+    "casa": {
+      "featureIds": [
+        532
+      ],
+      "name": "Casa",
+      "type": "St"
+    },
+    "del-norte": {
+      "featureIds": [
+        478
+      ],
+      "name": "Del Norte",
+      "type": "Wy"
+    },
+    "del-mar": {
+      "featureIds": [
+        436
+      ],
+      "name": "Del Mar",
+      "type": "Ct"
+    },
+    "del-sur": {
+      "featureIds": [
+        479
+      ],
+      "name": "Del Sur",
+      "type": "Wy"
+    },
+    "hermosa": {
+      "featureIds": [
+        389
+      ],
+      "name": "Hermosa",
+      "type": "Wy"
+    },
+    "pasatiempo": {
+      "featureIds": [
+        408
+      ],
+      "name": "Pasatiempo",
+      "type": "Dr"
+    },
+    "rancho": {
+      "featureIds": [
+        327
+      ],
+      "name": "Rancho",
+      "type": "Dr"
+    },
+    "higuera": {
+      "featureIds": [
+        1,
+        550,
+        595,
+        596
+      ],
+      "name": "Higuera",
+      "type": "St"
+    },
+    "chorro": {
+      "featureIds": [
+        8,
+        575,
+        584,
+        854
+      ],
+      "name": "Chorro",
+      "type": "St"
+    },
+    "osos": {
+      "featureIds": [
+        582,
+        583
+      ],
+      "name": "Osos",
+      "type": "St"
+    }
+  },
+  "businesses": {
+    "corazon-cafe": {
+      "address": "847 Higuera Street, San Luis Obispo",
+      "source": "https://www.corazoncafeslo.com/",
+      "geocode": {
+        "address": "847 Higuera St, San Luis Obispo, California, 93401",
+        "location": {
+          "x": -120.662587965216,
+          "y": 35.279883381575
+        },
+        "score": 100,
+        "attributes": {
+          "Match_addr": "847 Higuera St, San Luis Obispo, California, 93401",
+          "Addr_type": "PointAddress"
+        },
+        "extent": {
+          "xmin": -120.663587965216,
+          "ymin": 35.278883381575,
+          "xmax": -120.661587965216,
+          "ymax": 35.280883381575
+        }
+      }
+    },
+    "la-esquina-taqueria": {
+      "address": "1051 Nipomo Street, San Luis Obispo",
+      "source": "https://laesquinaslo.com/contact/",
+      "geocode": {
+        "address": "1051 Nipomo St, San Luis Obispo, California, 93401",
+        "location": {
+          "x": -120.666183466402,
+          "y": 35.278362904339
+        },
+        "score": 100,
+        "attributes": {
+          "Match_addr": "1051 Nipomo St, San Luis Obispo, California, 93401",
+          "Addr_type": "PointAddress"
+        },
+        "extent": {
+          "xmin": -120.667183466402,
+          "ymin": 35.277362904339,
+          "xmax": -120.665183466402,
+          "ymax": 35.279362904339
+        }
+      }
+    },
+    "cucina": {
+      "address": "2322 Broad Street, San Luis Obispo",
+      "source": "https://www.cucinakitchens.com/",
+      "geocode": {
+        "address": "2322 Broad St, San Luis Obispo, California, 93401",
+        "location": {
+          "x": -120.654459530792,
+          "y": 35.267642450178
+        },
+        "score": 100,
+        "attributes": {
+          "Match_addr": "2322 Broad St, San Luis Obispo, California, 93401",
+          "Addr_type": "PointAddress"
+        },
+        "extent": {
+          "xmin": -120.655459530792,
+          "ymin": 35.266642450178,
+          "xmax": -120.653459530792,
+          "ymax": 35.268642450178
+        }
+      }
+    },
+    "buen-dia-shop": {
+      "address": "790 Higuera Street, San Luis Obispo",
+      "source": "https://buendiadesign.com/pages/flagship-store-buen-dia-san-luis-obispo",
+      "geocode": {
+        "address": "790 Higuera St, San Luis Obispo, California, 93401",
+        "location": {
+          "x": -120.663175620447,
+          "y": 35.279901444577
+        },
+        "score": 100,
+        "attributes": {
+          "Match_addr": "790 Higuera St, San Luis Obispo, California, 93401",
+          "Addr_type": "PointAddress"
+        },
+        "extent": {
+          "xmin": -120.664175620447,
+          "ymin": 35.278901444577,
+          "xmax": -120.662175620447,
+          "ymax": 35.280901444577
+        }
+      }
+    },
+    "buen-dia-coffee": {
+      "address": "570 Higuera Street, Suite 190, San Luis Obispo",
+      "source": "https://buendiadesign.com/pages/buen-dia-coffee-shop-san-luis-obispo",
+      "geocode": {
+        "address": "570 Higuera St, Suite 190, San Luis Obispo, California, 93401",
+        "location": {
+          "x": -120.667051496295,
+          "y": 35.278080057017
+        },
+        "score": 100,
+        "attributes": {
+          "Match_addr": "570 Higuera St, Suite 190, San Luis Obispo, California, 93401",
+          "Addr_type": "Subaddress"
+        },
+        "extent": {
+          "xmin": -120.668051496295,
+          "ymin": 35.277080057017,
+          "xmax": -120.666051496295,
+          "ymax": 35.279080057017
+        }
+      }
+    }
+  },
+  "pending": []
+}

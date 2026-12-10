@@ -1,130 +1,62 @@
 (() => {
-  'use strict';
-  const $ = (selector) => document.querySelector(selector);
-  const allEntries = [...PROJECT_DATA.signs, ...PROJECT_DATA.streets];
-  const categories = { shop: 'Shop', restaurant: 'Restaurant', public: 'Public space', street: 'Street name' };
-  const state = { layer: 'both', category: 'all', query: '', selected: null };
-  const layers = new Map();
-  const homeView = { center: [35.2811, -120.6606], zoom: 16 };
-  let map;
-  const escape = (value) => String(value ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const normalize = (value) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  const badge = (entry) => entry.sample ? '<span class="sample-badge">Sample entry · not field data</span>' : '<span class="sample-badge">Field entry</span>';
-  function signVisual(entry) {
-    // Only allow local or HTTPS image paths; never inject arbitrary attributes or URLs.
-    const path = String(entry.photo || '');
-    if (/^(assets\/|https:\/\/)/.test(path)) return `<a class="photo-link" href="${escape(path)}" target="_blank" rel="noopener" aria-label="Open full photograph: ${escape(entry.title)}"><img class="detail-image" src="${escape(path)}" alt="${escape(entry.photoAlt || entry.text)}" loading="lazy"></a>`;
-    return `<div class="sample-sign ${entry.type === 'street' ? 'street' : ''}" lang="es"><span>${escape(entry.text)}</span><small>${entry.type === 'street' ? 'Route illustration' : 'Sign illustration · photo to be added'}</small></div>`;
-  }
-  function visibleEntries() {
-    return allEntries.filter((entry) => (state.layer === 'both' || entry.type === state.layer)
-      && (entry.type === 'street' || state.category === 'all' || entry.category === state.category)
-      && normalize([entry.title, entry.text, entry.translation || '', entry.location, categories[entry.category]].join(' ')).includes(normalize(state.query)));
-  }
-  function popup(entry) {
-    const box = document.createElement('div');
-    box.innerHTML = `${badge(entry)}<h3>${escape(entry.title)}</h3>${signVisual(entry)}<p>${escape(entry.location)}</p>`;
-    const button = document.createElement('button');
-    button.type = 'button'; button.textContent = 'View entry & analysis →';
-    button.addEventListener('click', () => showDetail(entry, true));
-    box.append(button);
-    return box;
-  }
-  function initializeMap() {
-    if (map) { setTimeout(() => map.invalidateSize(), 50); return; }
-    if (!window.L) { $('#map-status').hidden = false; $('#map-status').textContent = 'The map library could not load. You can still explore entries using the list.'; renderEntries(); return; }
-    map = L.map('map', { scrollWheelZoom: false }).setView(homeView.center, homeView.zoom);
-    let tileFailures = 0;
-    const tiles = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom: 19
-    }).addTo(map);
-    tiles.on('tileerror', () => { tileFailures += 1; if (tileFailures >= 3) { $('#map-status').hidden = false; $('#map-status').textContent = 'Some map tiles could not load. Check your internet connection. The entry list is still available.'; } });
-    tiles.on('tileload', () => { tileFailures = 0; $('#map-status').hidden = true; });
-    L.control.scale({ imperial: false }).addTo(map);
-    allEntries.forEach((entry) => {
-      const layer = entry.type === 'sign'
-        ? L.marker(entry.coordinates, { title: entry.title, alt: entry.title, icon: L.divIcon({ className: 'custom-marker', html: '<span class="pin-shape"></span>', iconSize: [28, 35], iconAnchor: [14, 32], popupAnchor: [0, -29] }) })
-        : L.polyline(entry.coordinates, { color: '#777b50', weight: 8, opacity: 0.9, lineCap: 'round' });
-      layer.bindPopup(popup(entry), { maxWidth: 300, minWidth: 220 });
-      if (entry.type === 'street') layer.bindTooltip(`${entry.title} · ${entry.sample ? 'sample segment' : 'mapped named route'}`, { sticky: true });
-      layer.on('click', () => { state.selected = entry.id; renderList(); showDetail(entry, false); });
-      layers.set(entry.id, layer);
-    });
-    renderEntries();
-    const mapped = [...layers.values()];
-    if (mapped.length) map.fitBounds(L.featureGroup(mapped).getBounds(), { padding: [30, 30] });
-  }
-  function renderList() {
-    const entries = visibleEntries();
-    $('#result-count').textContent = `${entries.length} ${entries.length === 1 ? 'entry' : 'entries'}`;
-    $('#entry-list').replaceChildren();
-    if (!entries.length) { const empty = document.createElement('p'); empty.className = 'empty-state'; empty.textContent = 'No entries match. Try another search or clear the filters.'; $('#entry-list').append(empty); }
-    entries.forEach((entry) => {
-      const card = document.createElement('button');
-      card.type = 'button'; card.className = `entry-card ${entry.type === 'street' ? 'street-card' : ''}`;
-      card.dataset.entry = entry.id; card.setAttribute('aria-pressed', String(state.selected === entry.id));
-      card.innerHTML = `<span class="entry-type">${escape(categories[entry.category])}</span><strong>${escape(entry.title)}</strong><small>${escape(entry.type === 'sign' ? entry.text : entry.sample ? 'Highlighted demonstration segment' : 'Mapped street route · field photograph')}</small><span class="card-meta"><span>${entry.sample ? 'Sample entry' : 'Collected Nov 12, 2026'}</span><span aria-hidden="true">↗</span></span>`;
-      card.addEventListener('click', () => selectEntry(entry));
-      $('#entry-list').append(card);
-    });
-    $('#category').disabled = state.layer === 'street';
-  }
-  function renderEntries() {
-    const entries = visibleEntries();
-    if (state.selected && !entries.some((entry) => entry.id === state.selected)) { state.selected = null; $('#entry-detail').hidden = true; map?.closePopup(); }
-    renderList();
-    if (map) allEntries.forEach((entry) => { const layer = layers.get(entry.id); if (entries.includes(entry)) { if (!map.hasLayer(layer)) layer.addTo(map); } else if (map.hasLayer(layer)) map.removeLayer(layer); });
-  }
-  function selectEntry(entry) {
-    state.selected = entry.id;
-    // Update the list state without replacing the focused card.
-    document.querySelectorAll('[data-entry]').forEach((card) => card.setAttribute('aria-pressed', String(card.dataset.entry === entry.id)));
-    const layer = layers.get(entry.id);
-    if (layer && map) {
-      if (entry.type === 'street') map.fitBounds(layer.getBounds(), { padding: [55, 70], maxZoom: 17, animate: false });
-      else map.setView(entry.coordinates, Math.max(map.getZoom(), 16), { animate: false });
-      layer.openPopup();
-    }
-    showDetail(entry, false);
-    if (window.matchMedia('(max-width: 620px)').matches) $('#map').scrollIntoView({ block: 'start', behavior: 'instant' });
-  }
-  function showDetail(entry, shouldScroll) {
-    const detail = $('#entry-detail');
-    const sourceItems = (entry.sources || []).map((source) => {
-      if (typeof source === 'string') return `<li>${escape(source)}</li>`;
-      return /^https:\/\//.test(source.url || '') ? `<li><a href="${escape(source.url)}" target="_blank" rel="noopener">${escape(source.title)}</a></li>` : `<li>${escape(source.title)}</li>`;
-    }).join('');
-    detail.innerHTML = `<div>${signVisual(entry)}<p class="detail-caption">${entry.photo ? 'Field photograph · November 12, 2026. Click to open the full image.' : 'Illustration only. No field photograph has been collected for this sample.'}</p></div><div><button type="button" class="detail-close">Close details</button>${badge(entry)}<h2 id="detail-title" tabindex="-1">${escape(entry.title)}</h2><p>${escape(entry.location)}</p><span class="detail-label">${entry.type === 'sign' ? 'Text & translation' : 'Route status'}</span><p>${entry.type === 'sign' ? `<span lang="es">${escape(entry.text)}</span> — ${escape(entry.translation)}` : escape(entry.routeStatus || 'Approximate sample segment. Exact route and extent to be verified.')}</p>${entry.type === 'street' ? `<span class="detail-label">Photographed text & literal translation</span><p><span lang="es">${escape(entry.text)}</span> — ${escape(entry.translation || '')}</p>` : ''}${entry.locationStatus ? `<span class="detail-label">Location accuracy</span><p>${escape(entry.locationStatus)}</p>` : ''}<span class="detail-label">${entry.sample ? 'Example observation' : 'Observation'}</span><p>${escape(entry.observation)}</p><span class="detail-label">${entry.sample ? 'Questions for analysis' : 'Preliminary interpretation'}</span><p>${escape(entry.analysis)}</p>${entry.history ? `<span class="detail-label">Naming history</span><p>${escape(entry.history)}</p>` : ''}<span class="detail-label">Collection date</span><p>${escape(entry.date || 'Not collected yet')}</p><span class="detail-label">Sources</span>${sourceItems ? `<ul>${sourceItems}</ul>` : '<p>No research sources added yet.</p>'}<a class="text-link" href="#research">About our methods →</a></div>`;
-    detail.hidden = false;
-    detail.querySelector('.detail-close').addEventListener('click', () => { detail.hidden = true; const selected = document.querySelector(`[data-entry="${entry.id}"]`); selected?.focus({ preventScroll: true }); });
-    if (shouldScroll) { detail.scrollIntoView({ block: 'start' }); $('#detail-title').focus({ preventScroll: true }); }
-  }
-  const researchAnchors = new Set(['research-question','research-methods','research-limits','research-sources','research-team']);
-  function route({ focus = false } = {}) {
-    const hash = location.hash.slice(1) || 'welcome';
-    if (hash === 'main') { $('#main').focus(); return; }
-    const sectionAnchor = researchAnchors.has(hash);
-    const page = sectionAnchor ? 'research' : ['welcome','map','findings','research'].includes(hash) ? hash : 'welcome';
-    document.querySelectorAll('.page').forEach((section) => { section.hidden = section.id !== `page-${page}`; });
-    document.querySelectorAll('[data-page]').forEach((link) => { if (link.dataset.page === page) link.setAttribute('aria-current','page'); else link.removeAttribute('aria-current'); });
-    document.title = `${{ welcome: 'Welcome', map: 'Explore the map', findings: 'Findings', research: 'Research' }[page]} · Spanish in SLO`;
-    if (page === 'map') initializeMap();
-    if (sectionAnchor) requestAnimationFrame(() => document.getElementById(hash).scrollIntoView({ block: 'start' }));
-    else { window.scrollTo({ top: 0, behavior: 'instant' }); if (focus) $('#main').focus({ preventScroll: true }); }
-  }
-  document.querySelectorAll('[data-layer]').forEach((button) => button.addEventListener('click', () => {
-    state.layer = button.dataset.layer;
-    document.querySelectorAll('[data-layer]').forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
-    renderEntries();
-  }));
-  $('#search').addEventListener('input', (event) => { state.query = event.target.value.trim(); renderEntries(); });
-  $('#category').addEventListener('change', (event) => { state.category = event.target.value; renderEntries(); });
-  $('#clear-filters').addEventListener('click', () => {
-    state.query = ''; state.category = 'all'; state.layer = 'both'; $('#search').value = ''; $('#category').value = 'all';
-    document.querySelectorAll('[data-layer]').forEach((item) => item.setAttribute('aria-pressed', String(item.dataset.layer === 'both')));
-    renderEntries();
-  });
-  $('#reset-map').addEventListener('click', () => { if (map) { map.closePopup(); const mapped = [...layers.values()].filter(layer => map.hasLayer(layer)); if (mapped.length) map.fitBounds(L.featureGroup(mapped).getBounds(), {padding:[30,30], animate:false}); else map.setView(homeView.center, homeView.zoom, { animate: false }); } });
-  window.addEventListener('hashchange', () => route({ focus: true }));
-  route();
+'use strict';
+const $ = s => document.querySelector(s);
+const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const normalize = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const original = [...PROJECT_DATA.signs, ...PROJECT_DATA.streets];
+const params = new URLSearchParams(location.search);
+let lang = params.get('lang') === 'en' ? 'en' : 'es';
+let map, layers = new Map();
+const state = {query:'', category:'all', layer:'both', selected:null};
+let view = null;
+const ids = ['welcome','map','findings','research'];
+const anchors = ['research-numbers','research-visibility','research-location','research-commercial','research-sources'];
+const t = () => COPY[lang];
+const entries = () => original.map(e => ({...e, title:lang==='en'?(e.titleEn||e.title):e.title, location:lang==='en'?e.locationEn:e.location}));
+const categories = () => lang === 'es' ? {shop:'Letrero',restaurant:'Letrero',public:'Letrero',street:'Nombre de calle'} : {shop:'Sign',restaurant:'Sign',public:'Sign',street:'Street name'};
+const link = (hash, label, cls='text-link') => `<a class="${cls}" href="#${hash}">${label} <span aria-hidden="true">↗</span></a>`;
+function renderInline(text){const source=String(text),pattern=/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g;let html='',last=0;for(const match of source.matchAll(pattern)){html+=esc(source.slice(last,match.index))+`<a href="${esc(match[2])}" target="_blank" rel="noopener">${esc(match[1])}</a>`;last=match.index+match[0].length;}return html+esc(source.slice(last));}
+function renderParagraph(text){return String(text).split('\n').filter(line=>line.trim()).map(line=>`<p>${renderInline(line)}</p>`).join('');}
+function build() {
+ const c=t(), research=RESEARCH_COPY[lang];
+ if(map){view={center:map.getCenter(),zoom:map.getZoom()};map.remove();map=null;layers=new Map();}
+ document.documentElement.lang=lang;
+ document.querySelector('meta[name="description"]').content = lang==='es' ? 'Un proyecto estudiantil sobre el español en los letreros de San Luis Obispo. Investigación en curso.' : 'A student research project on Spanish-language signs in San Luis Obispo. Research in progress.';
+ $('#site').innerHTML = `
+ <a class="skip-link" href="#main">${c.skip}</a>
+ <header class="site-header"><a class="wordmark" href="#welcome">${c.brand}<span>${c.subtitle}</span></a><div class="header-tools"><nav aria-label="${c.navigation}">${ids.map((id,i)=>`<a href="#${id}" data-page="${id}">${c.nav[i]}</a>`).join('')}</nav><div class="language-switch" role="group" aria-label="${c.language}"><button type="button" data-lang="es" lang="es" aria-pressed="${lang==='es'}">Español</button><button type="button" data-lang="en" lang="en" aria-pressed="${lang==='en'}">English</button></div></div></header>
+ <div class="prototype-note"><span class="status-dot"></span>${c.status}<span class="note-detail">— ${c.statusNote}</span></div>
+ <main id="main" tabindex="-1">
+ <section id="page-welcome" class="page" aria-labelledby="welcome-title"><div class="hero"><div class="hero-aside"><p class="eyebrow">${c.course}</p><span class="coordinate">35.2828° N · 120.6596° W</span><div class="hero-rule"></div><p>${c.aside}</p></div><div class="hero-copy"><h1 id="welcome-title">${c.hero}</h1><p class="lede">${esc(research.question)}</p>${link('map',c.explore,'button primary')}<p class="small muted">${c.small}</p></div></div>
+ <a href="#map" class="map-preview" aria-label="${c.explore}"><div class="preview-grid" aria-hidden="true"><div class="preview-creek"></div><span class="preview-road road-one"></span><span class="preview-road road-two"></span><span class="preview-road road-three"></span><span class="preview-label label-one">SANTA ROSA STREET</span><span class="preview-label label-two">SAN LUIS OBISPO</span><span class="preview-pin pin-one"></span><span class="preview-pin pin-two"></span></div><div class="preview-caption"><span>${c.field}</span><strong>${c.preview}</strong><span class="preview-arrow" aria-hidden="true">↗</span></div><span class="preview-disclaimer">${c.illustration}</span></a>
+ <div class="intro-grid"><p class="eyebrow">${c.closer}</p><div><h2>${esc(research.introHeading)}</h2><p>${esc(research.intro)}</p>${link('research',c.questionLink)}</div></div><div class="feature-grid">${c.features.map((f,i)=>`<a class="feature" href="#${ids[i+1]}"><span class="eyebrow">${f[0]}</span><h3>${f[1]}</h3><p>${f[2]}</p><span aria-hidden="true">↗</span></a>`).join('')}</div></section>
+ <section id="page-map" class="page" hidden aria-labelledby="map-title"><div class="page-heading map-heading"><div><p class="eyebrow">${c.field}</p><h1 id="map-title">${c.mapTitle}</h1></div><p>${c.mapIntro}</p></div><div class="map-toolbar"><div class="segmented" role="group" aria-label="${c.layerLabel}">${['both','sign','street'].map((l,i)=>`<button type="button" data-layer="${l}" aria-pressed="${state.layer===l}">${c.layers[i]}</button>`).join('')}</div><button type="button" id="reset-map" class="button quiet">${c.reset} ↺</button></div>
+ <div class="map-workspace"><aside class="map-sidebar" aria-label="${c.listLabel}"><label class="search-label" for="search">${c.search}</label><div class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="${c.placeholder}" value="${esc(state.query)}"></div><div class="results-heading"><span id="result-count" role="status"></span><button id="clear-filters" type="button">${c.clear}</button></div><div id="entry-list"></div></aside><div class="map-container"><div id="map" aria-label="${c.mapLabel}"></div><div id="map-status" role="status" hidden></div></div></div><p class="map-footnote">${c.mapFoot}</p><div id="entry-detail" class="entry-detail" hidden aria-labelledby="detail-title"></div>
+</section>
+ <section id="page-findings" class="page" hidden aria-labelledby="findings-title"><div class="page-heading"><p class="eyebrow">${c.findingEyebrow}</p><h1 id="findings-title">${c.findingTitle}</h1></div><div class="editorial-banner"><span class="eyebrow">${c.researchStatus}</span><h2>${lang==='es'?'Hallazgos pendientes.':'Findings to come.'}</h2><p>${lang==='es'?'Los hallazgos del grupo se incorporarán aquí.':'The group’s findings will be added here.'}</p></div></section>
+ <section id="page-research" class="page" hidden aria-labelledby="research-title"><div class="page-heading"><p class="eyebrow">${c.researchEyebrow}</p><h1 id="research-title">${esc(research.title)}</h1></div><div class="research-layout"><nav class="research-nav" aria-label="${c.nav[3]}"><a href="#research-numbers">${esc(research.numbersHeading)}</a>${research.sections.map((part)=>`<a href="#${part.id}">${esc(part.heading.split(':')[0])} · ${esc(part.heading.split(':')[1].trim())}</a>`).join('')}<a href="#research-sources">${lang==='es'?'Referencias':'References'}</a></nav><div class="research-body"><article id="research-numbers"><h2>${esc(research.numbersHeading)}</h2>${renderParagraph(research.numbers)}</article>${research.sections.map(part=>`<article id="${part.id}"><h2>${esc(part.heading)}</h2>${part.paragraphs.map(renderParagraph).join('')}</article>`).join('')}<article id="research-sources"><h2>${lang==='es'?'Referencias':'References'}</h2><ol class="references">${research.references.map(ref=>`<li>${renderInline(ref)}</li>`).join('')}</ol></article></div></div></section>
+ </main><footer class="site-footer"><a class="footer-brand" href="#welcome">${c.brand}</a><span>${c.footer}</span>${link('research-sources',c.methodsLink,'footer-link')}</footer>`;
+ wire(); route();
+}
+function visible() {
+ return entries().filter(e=>(state.layer==='both'||e.type===state.layer)&&(e.type==='street'||state.category==='all'||e.category===state.category)&&normalize([e.title,e.text,e.translation,e.location,categories()[e.category],original.find(o=>o.id===e.id).translation].join(' ')).includes(normalize(state.query)));
+}
+function photo(e) {return e.photo ? `<a class="photo-link" href="${esc(e.photo)}" target="_blank" rel="noopener" aria-label="${t().photoOpen} ${esc(e.title)}"><img class="detail-image" src="${esc(e.photo)}" alt="${esc(e.photoAlt)}" loading="lazy"></a>` : '';}
+function popup(e) {const box=document.createElement('div');box.innerHTML=`<h3>${esc(e.title)}</h3>${photo(e)}${e.location?`<p>${esc(e.location)}</p>`:''}`;const button=document.createElement('button');button.type='button';button.textContent=t().view;button.onclick=()=>detail(e,true);box.append(button);return box;}
+function initMap() {
+ if(map){requestAnimationFrame(()=>map.invalidateSize());return;}
+ if(!window.L){$('#map-status').hidden=false;$('#map-status').textContent=t().mapFailure;render();return;}
+ map=L.map('map',{scrollWheelZoom:false}).setView([35.292,-120.660],13);
+ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',maxZoom:19}).on('tileerror',()=>{$('#map-status').hidden=false;$('#map-status').textContent=t().tileFailure;}).on('tileload',()=>{$('#map-status').hidden=true;}).addTo(map);
+ L.control.scale({imperial:false}).addTo(map);
+ map.zoomControl._zoomInButton.setAttribute('aria-label',lang==='es'?'Acercar':'Zoom in');map.zoomControl._zoomOutButton.setAttribute('aria-label',lang==='es'?'Alejar':'Zoom out');
+ entries().filter(e=>e.coordinates).forEach(e=>{const layer=e.type==='sign'?L.marker(e.coordinates,{title:e.title,alt:e.title,icon:L.divIcon({className:'custom-marker',html:'<span class="pin-shape"></span>',iconSize:[28,35],iconAnchor:[14,32]})}):L.polyline(e.coordinates,{color:'#777b50',weight:8,opacity:.9});layer.bindPopup(popup(e),{maxWidth:300,minWidth:220});if(e.type==='street')layer.bindTooltip(e.title,{sticky:true});layer.on('click',()=>{state.selected=e.id;renderList();detail(e);});layers.set(e.id,layer);});
+ render(); if(view)map.setView(view.center,view.zoom);else if(layers.size)map.fitBounds(L.featureGroup([...layers.values()]).getBounds(),{padding:[30,30]});
+}
+function renderList(){const found=visible(),c=t();$('#result-count').textContent=`${found.length} ${found.length===1?c.entry:c.entries}`;$('#entry-list').replaceChildren();if(!found.length){const p=document.createElement('p');p.className='empty-state';p.textContent=c.noResults;$('#entry-list').append(p);}found.forEach(e=>{const button=document.createElement('button');button.type='button';button.className=`entry-card ${e.type==='street'?'street-card':''}`;button.dataset.entry=e.id;button.setAttribute('aria-pressed',String(state.selected===e.id));button.innerHTML=`<span class="entry-type">${categories()[e.category]}</span><strong>${esc(e.title)}</strong><small>${esc(e.translation || '')}</small><span class="card-meta"><span>${e.photo?c.withPhoto:c.textOnly}</span><span aria-hidden="true">↗</span></span>`;button.onclick=()=>{state.selected=e.id;document.querySelectorAll('[data-entry]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.entry===e.id)));const l=layers.get(e.id);if(l&&map){if(e.type==='street')map.fitBounds(l.getBounds(),{padding:[40,40],maxZoom:17});else map.setView(e.coordinates,16);l.openPopup();}detail(e,true);};$('#entry-list').append(button);});}
+function render(){const found=visible();if(state.selected&&!found.some(e=>e.id===state.selected)){state.selected=null;$('#entry-detail').hidden=true;map?.closePopup();}renderList();if(map)entries().forEach(e=>{const l=layers.get(e.id);if(!l)return;if(found.some(v=>v.id===e.id)){if(!map.hasLayer(l))l.addTo(map);}else if(map.hasLayer(l))map.removeLayer(l);});}
+function detail(e,focus=false){const c=t(),target=$('#entry-detail');const block=(label,value)=>value?`<span class="detail-label">${label}</span><p>${esc(value)}</p>`:'';target.classList.toggle('text-only-detail',!e.photo);target.innerHTML=`${e.photo?`<div>${photo(e)}</div>`:''}<div><button type="button" class="detail-close">${c.close}</button><h2 id="detail-title" tabindex="-1">${esc(e.title)}</h2>${block(c.words,e.text)}${block(c.translation,e.translation)}${e.locationSource?`<span class="detail-label">${c.location}</span><p><a href="${esc(e.locationSource)}" target="_blank" rel="noopener">${esc(e.location)}</a></p>`:block(c.location,e.location)}</div>`;target.hidden=false;target.querySelector('.detail-close').onclick=()=>{target.hidden=true;$(`[data-entry="${e.id}"]`)?.focus({preventScroll:true});};if(focus){target.scrollIntoView({block:'start'});$('#detail-title').focus({preventScroll:true});}}
+function route(focus=false){const hash=location.hash.slice(1)||'welcome';if(hash==='main'){$('#main').focus();return;}const page=anchors.includes(hash)?'research':ids.includes(hash)?hash:'welcome';document.querySelectorAll('.page').forEach(el=>el.hidden=el.id!==`page-${page}`);document.querySelectorAll('[data-page]').forEach(el=>{if(el.dataset.page===page)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});document.title=`${t().nav[ids.indexOf(page)]} · ${lang==='es'?'Español en SLO':'Spanish in SLO'}`;if(page==='map'){initMap();if(state.selected){const e=entries().find(e=>e.id===state.selected);if(e)detail(e);}}if(anchors.includes(hash))requestAnimationFrame(()=>document.getElementById(hash).scrollIntoView());else if(focus){window.scrollTo(0,0);$('#main').focus({preventScroll:true});}}
+function wire(){document.querySelectorAll('[data-lang]').forEach(button=>button.onclick=()=>{if(lang===button.dataset.lang)return;const y=window.scrollY;lang=button.dataset.lang;const url=new URL(location.href);if(lang==='es')url.searchParams.delete('lang');else url.searchParams.set('lang','en');history.replaceState(null,'',url);build();requestAnimationFrame(()=>{window.scrollTo(0,y);$(`[data-lang="${lang}"]`).focus({preventScroll:true});});});document.querySelectorAll('[data-layer]').forEach(button=>button.onclick=()=>{state.layer=button.dataset.layer;document.querySelectorAll('[data-layer]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));render();});$('#search').oninput=e=>{state.query=e.target.value;render();};$('#clear-filters').onclick=()=>{state.query='';state.category='all';state.layer='both';$('#search').value='';document.querySelectorAll('[data-layer]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.layer==='both')));render();};$('#reset-map').onclick=()=>{if(!map)return;map.closePopup();const active=[...layers.values()].filter(l=>map.hasLayer(l));if(active.length)map.fitBounds(L.featureGroup(active).getBounds(),{padding:[30,30]});else map.setView([35.2828,-120.6596],13);};}
+window.addEventListener('hashchange',()=>route(true));build();
 })();

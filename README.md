@@ -1,24 +1,9 @@
-# Spanish in SLO
+# Español en SLO
 
-A static student research website for SPAN 2207. The current collection contains three field photographs collected November 12, 2026. Interpretations are preliminary.
+Bilingual student research website: Spanish by default, with an English toggle.
 
-## Preview
+This update organizes the group’s supplied Spanish introduction and research without changing its wording. It includes 27 collection entries, 17 mapped street routes, five verified business locations, and supplied photographs. El Camino Real is excluded. Findings are pending.
 
-Open `index.html` in a browser, or serve this directory with `python3 -m http.server 8000` and visit http://localhost:8000/. The map tiles and Google Fonts need internet access. The Leaflet library is bundled locally.
+Open index.html locally to preview. Map tiles and fonts require internet access. GitHub Pages currently publishes main from the repository root. Keep this draft branch separate from main until the group finishes its review.
 
-## Publish
-
-Upload this directory's contents to the root of a GitHub repository. Set Settings → Pages → Deploy from a branch → main → /(root). No build step, package installation, API key, or paid domain is required.
-
-## Content
-
-- `data.js`: sign and street entries. Coordinates use latitude, longitude order. Street coordinate arrays may trace a complete verified street or a specified section. Keep `sample: true` for examples; set false only after collecting and verifying an entry. Use an `assets/` relative path for `photo`, with a descriptive `photoAlt`.
-- `index.html`: page text, research methods, bibliography, findings, and group information.
-- `styles.css`: colors and font pairing (Cormorant Garamond / Source Sans 3).
-- `app.js`: hash navigation, filtering, interactive map, entry detail panel.
-- `assets/`: photos and favicon.
-- `vendor/`: Leaflet 1.9.4 and license.
-
-When replacing all examples, also revise the global prototype banner, map footnote, research status, photo captions, and findings text. Street routes use SLOStreetCenterlines geometry retrieved November 13, 2026. Independent source segments remain separate to prevent false diagonal connectors. Naming history remains unverified. Luna Rustica is pinned at the approximate photo camera position; its listed address is 2959 Broad Street. See assets/collection-provenance.json for source records.
-
-The basemap uses OpenStreetMap with visible attribution. Respect https://operations.osmfoundation.org/policies/tiles/ and do not bulk-download tiles. Leaflet license is included in `vendor/LEAFLET-LICENSE.txt`.
+Files: research.js contains supplied Spanish research and a separate English translation; data.js contains collection records; content.js and app.js provide the interface; styles.css provides layout. Map location sources are recorded in assets/map-location-sources.json.
