@@ -3,9 +3,9 @@ window.PROJECT_DATA = {
   "signs": [
     {
       "id": "corazon-cafe",
-      "title": "corazon cafe",
-      "text": "corazon cafe",
-      "translation": "heart cafe",
+      "title": "Corazon Cafe",
+      "text": "Corazon Cafe",
+      "translation": "Heart cafe",
       "location": "847 Higuera Street, San Luis Obispo",
       "locationEn": "847 Higuera Street, San Luis Obispo",
       "type": "sign",
@@ -16,7 +16,9 @@ window.PROJECT_DATA = {
       ],
       "photo": null,
       "photoAlt": "corazon cafe",
-      "locationSource": "https://www.corazoncafeslo.com/"
+      "locationSource": "https://www.corazoncafeslo.com/",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "lavarse-las-manos",
@@ -29,7 +31,9 @@ window.PROJECT_DATA = {
       "category": "public",
       "coordinates": null,
       "photo": "assets/collection/lavarse-las-manos.jpeg",
-      "photoAlt": "¡Lávese las manos!"
+      "photoAlt": "¡Lávese las manos!",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "sembrando-raices",
@@ -42,7 +46,9 @@ window.PROJECT_DATA = {
       "category": "public",
       "coordinates": null,
       "photo": "assets/collection/sembrando-raices.jpeg",
-      "photoAlt": "Sembrando raíces"
+      "photoAlt": "Sembrando raíces",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "equipo-de-debate",
@@ -55,7 +61,9 @@ window.PROJECT_DATA = {
       "category": "public",
       "coordinates": null,
       "photo": "assets/collection/equipo-de-debate.jpeg",
-      "photoAlt": "Equipo de debate"
+      "photoAlt": "Equipo de debate",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "bailey",
@@ -68,13 +76,15 @@ window.PROJECT_DATA = {
       "category": "public",
       "coordinates": null,
       "photo": "assets/collection/bailey.jpeg",
-      "photoAlt": "Bienvenidos a la Facultad Bailey"
+      "photoAlt": "Bienvenidos a la Facultad Bailey",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "la-esquina-taqueria",
       "title": "La Esquina Taqueria",
       "text": "La Esquina Taqueria",
-      "translation": "",
+      "translation": "The corner taco shop",
       "location": "1051 Nipomo Street, San Luis Obispo",
       "locationEn": "1051 Nipomo Street, San Luis Obispo",
       "type": "sign",
@@ -85,7 +95,9 @@ window.PROJECT_DATA = {
       ],
       "photo": null,
       "photoAlt": "Taquería — nombre pendiente",
-      "locationSource": "https://laesquinaslo.com/contact/"
+      "locationSource": "https://laesquinaslo.com/contact/",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "cucina",
@@ -102,7 +114,9 @@ window.PROJECT_DATA = {
       ],
       "photo": "assets/collection/cucina.jpeg",
       "photoAlt": "Cucina — Kitchens & Baths",
-      "locationSource": "https://www.cucinakitchens.com/"
+      "locationSource": "https://www.cucinakitchens.com/",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "noche-buena",
@@ -115,12 +129,14 @@ window.PROJECT_DATA = {
       "category": "public",
       "coordinates": null,
       "photo": "assets/collection/noche-buena.png",
-      "photoAlt": "NOCHE BUENA"
+      "photoAlt": "NOCHE BUENA",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "buen-dia-shop",
-      "title": "buen dia",
-      "text": "buen dia",
+      "title": "Buen Día",
+      "text": "Buen Día",
       "translation": "",
       "location": "790 Higuera Street, San Luis Obispo",
       "locationEn": "790 Higuera Street, San Luis Obispo",
@@ -132,12 +148,14 @@ window.PROJECT_DATA = {
       ],
       "photo": null,
       "photoAlt": "buen dia",
-      "locationSource": "https://buendiadesign.com/pages/flagship-store-buen-dia-san-luis-obispo"
+      "locationSource": "https://buendiadesign.com/pages/flagship-store-buen-dia-san-luis-obispo",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "buen-dia-coffee",
-      "title": "buen dia",
-      "text": "buen dia",
+      "title": "Buen Día",
+      "text": "Buen Día",
       "translation": "",
       "location": "570 Higuera Street, Suite 190, San Luis Obispo",
       "locationEn": "570 Higuera Street, Suite 190, San Luis Obispo",
@@ -149,7 +167,9 @@ window.PROJECT_DATA = {
       ],
       "photo": null,
       "photoAlt": "buen dia",
-      "locationSource": "https://buendiadesign.com/pages/buen-dia-coffee-shop-san-luis-obispo"
+      "locationSource": "https://buendiadesign.com/pages/buen-dia-coffee-shop-san-luis-obispo",
+      "purpose": "",
+      "purposeEn": ""
     }
   ],
   "streets": [
@@ -715,7 +735,9 @@ window.PROJECT_DATA = {
         ]
       ],
       "photo": "assets/collection/santa-rosa.jpeg",
-      "photoAlt": "Santa Rosa Street"
+      "photoAlt": "Santa Rosa Street",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "el-capitan",
@@ -739,13 +761,15 @@ window.PROJECT_DATA = {
         ]
       ],
       "photo": null,
-      "photoAlt": "El Capitan Way"
+      "photoAlt": "El Capitan Way",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "calle-del-caminos",
-      "title": "calle del caminos",
-      "text": "calle del caminos",
-      "translation": "street of paths",
+      "title": "Calle del Caminos",
+      "text": "Calle del Caminos",
+      "translation": "Street of paths",
       "location": "Calle",
       "locationEn": "Street",
       "type": "street",
@@ -781,7 +805,9 @@ window.PROJECT_DATA = {
         ]
       ],
       "photo": null,
-      "photoAlt": "calle del caminos"
+      "photoAlt": "calle del caminos",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "manzanita",
@@ -929,7 +955,9 @@ window.PROJECT_DATA = {
         ]
       ],
       "photo": null,
-      "photoAlt": "Manzanita Way"
+      "photoAlt": "Manzanita Way",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "conejo",
@@ -957,7 +985,9 @@ window.PROJECT_DATA = {
         ]
       ],
       "photo": null,
-      "photoAlt": "Conejo Avenue"
+      "photoAlt": "Conejo Avenue",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "alta",
@@ -1029,7 +1059,9 @@ window.PROJECT_DATA = {
         ]
       ],
       "photo": null,
-      "photoAlt": "Alta Street"
+      "photoAlt": "Alta Street",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "buena-vista",
@@ -1965,7 +1997,9 @@ window.PROJECT_DATA = {
         ]
       ],
       "photo": null,
-      "photoAlt": "Buena Vista Avenue"
+      "photoAlt": "Buena Vista Avenue",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "casa",
@@ -2005,13 +2039,15 @@ window.PROJECT_DATA = {
         ]
       ],
       "photo": null,
-      "photoAlt": "Casa Street"
+      "photoAlt": "Casa Street",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "del-norte",
-      "title": "Del norte way",
-      "text": "Del norte way",
-      "translation": "to the north way",
+      "title": "Del Norte Way",
+      "text": "Del Norte Way",
+      "translation": "To the north way",
       "location": "",
       "locationEn": "",
       "type": "street",
@@ -2109,13 +2145,15 @@ window.PROJECT_DATA = {
         ]
       ],
       "photo": null,
-      "photoAlt": "Del norte way"
+      "photoAlt": "Del norte way",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "del-mar",
-      "title": "del mar court",
-      "text": "del mar court",
-      "translation": "of the sea court",
+      "title": "Del Mar Court",
+      "text": "Del Mar Court",
+      "translation": "Of the sea court",
       "location": "",
       "locationEn": "",
       "type": "street",
@@ -2141,13 +2179,15 @@ window.PROJECT_DATA = {
         ]
       ],
       "photo": null,
-      "photoAlt": "del mar court"
+      "photoAlt": "del mar court",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "del-sur",
-      "title": "del sur way",
-      "text": "del sur way",
-      "translation": "to the south way",
+      "title": "Del Sur Way",
+      "text": "Del Sur Way",
+      "translation": "To the south way",
       "location": "",
       "locationEn": "",
       "type": "street",
@@ -2245,13 +2285,15 @@ window.PROJECT_DATA = {
         ]
       ],
       "photo": null,
-      "photoAlt": "del sur way"
+      "photoAlt": "del sur way",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "hermosa",
-      "title": "hermosa way",
-      "text": "hermosa way",
-      "translation": "beauty way",
+      "title": "Hermosa Way",
+      "text": "Hermosa Way",
+      "translation": "Beauty way",
       "location": "",
       "locationEn": "",
       "type": "street",
@@ -2357,13 +2399,15 @@ window.PROJECT_DATA = {
         ]
       ],
       "photo": null,
-      "photoAlt": "hermosa way"
+      "photoAlt": "hermosa way",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "pasatiempo",
-      "title": "pasatiempo drive",
-      "text": "pasatiempo drive",
-      "translation": "pass time drive",
+      "title": "Pasatiempo Drive",
+      "text": "Pasatiempo Drive",
+      "translation": "Pass time drive",
       "location": "",
       "locationEn": "",
       "type": "street",
@@ -2441,13 +2485,15 @@ window.PROJECT_DATA = {
         ]
       ],
       "photo": null,
-      "photoAlt": "pasatiempo drive"
+      "photoAlt": "pasatiempo drive",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "rancho",
-      "title": "rancho drive",
-      "text": "rancho drive",
-      "translation": "ranch drive",
+      "title": "Rancho Drive",
+      "text": "Rancho Drive",
+      "translation": "Ranch drive",
       "location": "",
       "locationEn": "",
       "type": "street",
@@ -2485,13 +2531,15 @@ window.PROJECT_DATA = {
         ]
       ],
       "photo": null,
-      "photoAlt": "rancho drive"
+      "photoAlt": "rancho drive",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "higuera",
       "title": "Higuera Street",
       "text": "Higuera Street",
-      "translation": "fig street",
+      "translation": "Fig street",
       "location": "",
       "locationEn": "",
       "type": "street",
@@ -3035,13 +3083,15 @@ window.PROJECT_DATA = {
         ]
       ],
       "photo": "assets/collection/higuera.jpeg",
-      "photoAlt": "Higuera Street"
+      "photoAlt": "Higuera Street",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "chorro",
-      "title": "chorro street",
-      "text": "chorro street",
-      "translation": "stream",
+      "title": "Chorro Street",
+      "text": "Chorro Street",
+      "translation": "Stream",
       "location": "",
       "locationEn": "",
       "type": "street",
@@ -3341,12 +3391,14 @@ window.PROJECT_DATA = {
         ]
       ],
       "photo": null,
-      "photoAlt": "chorro street"
+      "photoAlt": "chorro street",
+      "purpose": "",
+      "purposeEn": ""
     },
     {
       "id": "osos",
-      "title": "osos",
-      "text": "osos",
+      "title": "Osos",
+      "text": "Osos",
       "translation": "",
       "location": "",
       "locationEn": "",
@@ -3443,7 +3495,9 @@ window.PROJECT_DATA = {
         ]
       ],
       "photo": "assets/collection/osos.jpeg",
-      "photoAlt": "osos"
+      "photoAlt": "osos",
+      "purpose": "",
+      "purposeEn": ""
     }
   ]
 };

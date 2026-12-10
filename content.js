@@ -39,3 +39,6 @@ Object.assign(COPY.en, {firstBody:'Findings to be added.', provenance:'The photo
 
 Object.assign(COPY.es, {mapFoot:'Las líneas muestran los recorridos de las calles disponibles en los mapas municipales y del condado, no puntos de toma de fotografías. Las ubicaciones de negocios proceden de sus sitios oficiales. Los registros pendientes siguen disponibles en la lista.'});
 Object.assign(COPY.en, {mapFoot:'Lines show street routes available in city and county datasets, not photograph locations. Business addresses come from their official websites. Pending entries remain available in the list.'});
+
+COPY.es.purpose='Propósito';
+COPY.en.purpose='Purpose';
