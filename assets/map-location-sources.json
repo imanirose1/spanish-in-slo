@@ -295,5 +295,27 @@
       ],
       "source": "Location described by the group; coordinates from embedded GPS in the supplied photograph."
     }
+  },
+  "newDowntownPhotographs": {
+    "hola-slo": {
+      "address": "845 Higuera Street, San Luis Obispo",
+      "addressSource": "Printed on the supplied Spanglish Social Club poster. Group confirms the poster was at Hola SLO.",
+      "coordinates": [
+        35.2799305556,
+        -120.6627194444
+      ],
+      "coordinateSource": "GPS embedded in the corresponding supplied photograph."
+    },
+    "spanglish-social-club": {
+      "address": "845 Higuera Street, San Luis Obispo",
+      "addressSource": "Printed on the supplied Spanglish Social Club poster. Group confirms the poster was at Hola SLO.",
+      "coordinates": [
+        35.2799333333,
+        -120.66275
+      ],
+      "coordinateSource": "GPS embedded in the corresponding supplied photograph."
+    },
+    "collectionDate": "2026-12-12",
+    "collectionDateSource": "Confirmed by the group."
   }
 }

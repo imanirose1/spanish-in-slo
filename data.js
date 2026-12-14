@@ -14,8 +14,8 @@ window.PROJECT_DATA = {
         35.279883381575,
         -120.662587965216
       ],
-      "photo": null,
-      "photoAlt": "corazon cafe",
+      "photo": "assets/collection/corazon-cafe.jpeg",
+      "photoAlt": "Corazon Cafe",
       "locationSource": "https://www.corazoncafeslo.com/",
       "purpose": "Nombre de restaurante.",
       "purposeEn": "Restaurant name"
@@ -182,6 +182,42 @@ window.PROJECT_DATA = {
       "locationSource": "https://buendiadesign.com/pages/buen-dia-coffee-shop-san-luis-obispo",
       "purpose": "Nombre de restaurante.",
       "purposeEn": "Restaurant name"
+    },
+    {
+      "id": "hola-slo",
+      "title": "Hola SLO",
+      "text": "HOLA SLO",
+      "translation": "Hello SLO",
+      "purpose": "Nombre de un negocio enfocado en la cultura española en SLO.",
+      "purposeEn": "Business name focused on Spanish culture in SLO",
+      "location": "845 Higuera Street, centro de San Luis Obispo",
+      "locationEn": "845 Higuera Street, downtown San Luis Obispo",
+      "type": "sign",
+      "category": "public",
+      "coordinates": [
+        35.2799305556,
+        -120.6627194444
+      ],
+      "photo": "assets/collection/hola-slo.jpeg",
+      "photoAlt": "HOLA SLO"
+    },
+    {
+      "id": "spanglish-social-club",
+      "title": "Spanglish Social Club",
+      "text": "SPANGLISH SOCIAL CLUB\nAt Hola SLO\nEspañol\n“no sabo”\nTodos están bienvenidos.\ntodo el chisme",
+      "translation": "“Todos están bienvenidos”: Everyone is welcome.\n“todo el chisme”: All the gossip.",
+      "purpose": "Invitar a las personas a un club de Spanglish dirigido a hablantes bilingües.",
+      "purposeEn": "To invite people to a Spanglish club, aimed at bilingual speakers.",
+      "location": "Hola SLO, 845 Higuera Street, centro de San Luis Obispo",
+      "locationEn": "Hola SLO, 845 Higuera Street, downtown San Luis Obispo",
+      "type": "sign",
+      "category": "public",
+      "coordinates": [
+        35.2799333333,
+        -120.66275
+      ],
+      "photo": "assets/collection/spanglish-social-club.jpeg",
+      "photoAlt": "Spanglish Social Club at Hola SLO"
     }
   ],
   "streets": [
