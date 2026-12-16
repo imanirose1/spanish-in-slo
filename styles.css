@@ -25,3 +25,6 @@
 @media(max-width:650px){.question-panel{padding:28px 24px;margin-bottom:30px}.question-panel h2{font-size:34px}.census-panel{padding:23px 18px}.census-panel h3{font-size:29px!important}.census-stat-grid{gap:15px}.census-ring{width:125px;height:125px}.census-ring>span{font-size:36px}.census-ring small{font-size:20px}.census-count{padding-left:15px}.census-count strong{font-size:45px}.census-age{font-size:11px}.census-approx{font-size:9px;letter-spacing:.04em}.census-source-row>a{font-size:13px}.method-steps li{grid-template-columns:28px 1fr;gap:12px}}
 
 .team-byline{font-size:16px;margin-top:12px;color:var(--blue)}
+
+/* APA reference list: alphabetical entries with hanging indents. */
+.references{list-style:none;padding:0;margin:24px 0}.references li{padding-left:2em;text-indent:-2em;line-height:2;margin-bottom:18px}.results-source-link{border-top:1px solid var(--line);padding-top:24px}.research-body p{overflow-wrap:break-word}
