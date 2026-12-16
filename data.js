@@ -1,4 +1,3 @@
-// Group entry text, translations, and purposes; mapped locations.
 window.PROJECT_DATA = {
   "signs": [
     {
@@ -163,25 +162,6 @@ window.PROJECT_DATA = {
       "locationSource": "https://buendiadesign.com/pages/flagship-store-buen-dia-san-luis-obispo",
       "purpose": "Nombre de negocio.",
       "purposeEn": "Business name"
-    },
-    {
-      "id": "buen-dia-coffee",
-      "title": "Buen Día",
-      "text": "Buen Día",
-      "translation": "Good day",
-      "location": "570 Higuera Street, Suite 190, San Luis Obispo",
-      "locationEn": "570 Higuera Street, Suite 190, San Luis Obispo",
-      "type": "sign",
-      "category": "public",
-      "coordinates": [
-        35.278080057017,
-        -120.667051496295
-      ],
-      "photo": null,
-      "photoAlt": "buen dia",
-      "locationSource": "https://buendiadesign.com/pages/buen-dia-coffee-shop-san-luis-obispo",
-      "purpose": "Nombre de restaurante.",
-      "purposeEn": "Restaurant name"
     },
     {
       "id": "hola-slo",

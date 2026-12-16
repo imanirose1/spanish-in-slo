@@ -46,3 +46,12 @@ COPY.en.purpose='Purpose';
 // Current collection and completed results supersede the early draft labels.
 Object.assign(COPY.es, {nav:['Inicio','Mapa','Resultados','Investigación'], status:'PROYECTO DE INVESTIGACIÓN',statusNote:'Trabajo de campo: 8 de noviembre–12 de diciembre de 2026',footer:'Proyecto estudiantil',researchEyebrow:'LAS FUENTES Y EL PROCESO',mapFoot:'Las líneas muestran los recorridos de las calles de los mapas municipales y del condado. Los pines indican los lugares de observación registrados; las ubicaciones de negocios se contrastaron con sus sitios oficiales. Algunos ejemplos no tienen foto porque se observaron mientras íbamos en carro.',features:[['01 / EXPLORAR','Letreros y calles','Consulta fotografías, ubicaciones y nombres de calles de nuestra colección.'],['02 / INTERPRETAR','Resultados y conclusión','Lee los resultados y las limitaciones de nuestra investigación.'],['03 / COMPRENDER','Preguntas y métodos','Conoce cómo realizamos la investigación y consulta las referencias.']]});
 Object.assign(COPY.en, {nav:['Welcome','Map','Results','Research'],status:'RESEARCH PROJECT',statusNote:'Fieldwork: November 8–December 12, 2026',footer:'Student research',researchEyebrow:'SOURCES AND PROCESS',mapFoot:'Lines show street routes from city and county maps. Pins indicate recorded observation locations; business locations were cross-checked with their official websites. Some examples have no photograph because they were observed while traveling by car.',features:[['01 / EXPLORE','Signs and streets','Explore photographs, locations, and street names in our collection.'],['02 / INTERPRET','Results and conclusion','Read our research results and limitations.'],['03 / UNDERSTAND','Questions and methods','Learn how we conducted the research and consult the references.']]});
+
+// Read the research before the results in both navigation and homepage links.
+for (const language of ['es','en']) {
+ const copy=COPY[language];
+ copy.nav=language==='es'?['Inicio','Mapa','Investigación','Resultados']:['Welcome','Map','Research','Results'];
+ copy.features=[copy.features[0],copy.features[2],copy.features[1]];
+ copy.features[1][0]=language==='es'?'02 / COMPRENDER':'02 / UNDERSTAND';
+ copy.features[2][0]=language==='es'?'03 / INTERPRETAR':'03 / INTERPRET';
+}
