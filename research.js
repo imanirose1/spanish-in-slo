@@ -53,28 +53,28 @@ window.RESEARCH_COPY = {
       "sections": [
         {
           "id": "results-1",
-          "heading": "",
+          "heading": "Contexto demográfico",
           "paragraphs": [
             "Para entender los resultados de nuestro proyecto de investigación, que se enfoca en dónde aparece el español en los espacios públicos de San Luis Obispo, es importante notar la demografía base de esta ciudad. Como se menciona en la parte de investigación, según el Censo de los Estados Unidos (U.S. Census Bureau, 2025), hay un estimado del 11,1% de la población de 5 años o más de San Luis Obispo que habla español en casa —esto es alrededor de 7.000 personas. Además, el Censo también proporciona información sobre el tamaño de la población de San Luis Obispo, que en 2025 era de alrededor de 50.363 habitantes (U.S. Census Bureau, s. f.). Esta proporción en sí misma muestra la tendencia general de la demografía dentro de San Luis Obispo; es decir, que la mayoría de la población es blanca, en lugar de ser de ascendencia hispana o asiática. De esta manera, las diferencias en la presencia de los idiomas en los espacios públicos también pueden reflejar la composición demográfica de la comunidad. Por esa razón, tiene sentido que nosotros no pudiéramos encontrar español frecuentemente por San Luis Obispo."
           ]
         },
         {
           "id": "results-2",
-          "heading": "",
+          "heading": "La señalización vial",
           "paragraphs": [
             "Además, otro aspecto de nuestro proyecto de investigación que tuvo una influencia en nuestros resultados fue el predominio de la función simbólica en la señalización vial. Por ejemplo, en vez de encontrar señalización que provocaba una idea o un tipo de instrucción, la mayoría de la señalización era símbolo de la historia de San Luis Obispo. Según Encyclopaedia Britannica (s. f.), la Misión de San Luis Obispo fue fundada por Junípero Serra el primero de septiembre de 1772. Esto demuestra que, durante gran parte de la historia de San Luis Obispo, la ciudad estuvo poblada por personas españolas, lo que dio origen a muchos de los nombres de calles en español en todo San Luis Obispo. Por ejemplo, algunos de los nombres de calles más populares de San Luis Obispo, entre los que se incluyen Higuera, Santa Rosa y Osos, se traducen directamente al inglés. Como se mencionó anteriormente, esto le da representación a la historia de San Luis Obispo y simboliza que alguna vez hubo colonos españoles que modernizaron gran parte de la ciudad en la que vivimos hoy. Como se mencionó en el análisis de investigación, Landry y Bourhis (1997) explican cómo un nombre de calle identifica un lugar, un uso simbólico. Además, Landry y Bourhis (1997) agregan cómo un aviso sobre servicios o instrucciones comunica otro tipo de información, un uso funcional para el público. Por lo tanto, aunque el español se ve mucho en las calles de San Luis Obispo, estos letreros no informan ni ayudan a los hispanohablantes en el área de hoy, ya que cualquier persona puede usar esos nombres para ubicarse sin saber español por la pronunciación sugerida. Más bien, esta señalización sirve para recordar o dar información a la historia de la ciudad —que esta área fue fundada por los españoles. La popularidad de la señalización histórica contrasta con la falta de mensajes prácticos o traducidos en el resto de los espacios públicos."
           ]
         },
         {
           "id": "results-3",
-          "heading": "",
+          "heading": "La señalización comercial",
           "paragraphs": [
             "Dado que acabamos de analizar los hallazgos que se enfocaron en la señalización con mayor carga simbólica, ahora se discutirá la señalización comercial en todo San Luis Obispo. Como se mencionó anteriormente, el aspecto simbólico del español en San Luis Obispo no sólo se registra a través del contexto histórico, sino que la tendencia continúa a medida que los lugares comerciales utilizan el idioma español para construir una identidad, en lugar de dar instrucciones específicas o comunicar información práctica. Como observamos en negocios locales como Buen Día y La Esquina Taquería, el español aparece únicamente en el nombre, sin tener influencia en el menú, los precios ni los horarios de apertura diarios. Este resultado se relaciona directamente con la información presentada por Cipria y O’Rourke (2024), quienes señalan que los restaurantes reservan el uso del español por razones simbólicas, mientras que el inglés se utiliza para proporcionar información real. En el contexto de San Luis Obispo, estos nombres comerciales se vinculan con la autenticidad cultural al mismo tiempo que atraen a los turistas, sin ofrecer verdaderamente una función bilingüe para los hispanohablantes."
           ]
         },
         {
           "id": "results-4",
-          "heading": "",
+          "heading": "Alcance y limitaciones",
           "paragraphs": [
             "Un punto específico de sesgo que vale la pena señalar con respecto a nuestros hallazgos son las diferentes ubicaciones regionales analizadas, así como el alcance del muestreo. Investigamos regiones con alta densidad de población en San Luis Obispo, enfocándonos principalmente en el campus de Cal Poly y el centro de San Luis Obispo. Aunque se encontraron algunos letreros en español en esas áreas, estos aparecieron con mayor frecuencia en los nombres de las calles. En general, esto significa que nuestros hallazgos no cubrieron todo San Luis Obispo; sin embargo, son un buen indicador de qué tanto se concentra realmente el español en la señalización de la ciudad. Dicho esto, podría existir cierto sesgo en nuestros resultados. Por ejemplo, un punto de sesgo que es importante comprender —y que, por consiguiente, podría haber tenido un impacto en lo que encontramos— fue no haber revisado cada una de las regiones dentro de San Luis Obispo. Se podría suponer que las zonas más industriales o con mucha construcción en San Luis Obispo podrían tener más señalización en español debido a la necesidad de dar instrucciones dentro de ese ámbito laboral. Al haber diversidad lingüística entre los trabajadores, tener letreros traducidos podría ser más común y, por lo tanto, es algo que no se refleja en nuestros resultados."
           ]
@@ -142,28 +142,28 @@ window.RESEARCH_COPY = {
       "sections": [
         {
           "id": "results-1",
-          "heading": "",
+          "heading": "Demographic context",
           "paragraphs": [
             "To understand the results of our research project, which focuses on where Spanish appears in the public spaces of San Luis Obispo, it is important to note the city’s basic demographics. As mentioned in the research section, according to the United States Census (U.S. Census Bureau, 2025), an estimated 11.1% of the San Luis Obispo population age five and over speaks Spanish at home—around 7,000 people. The Census also provides information on the size of San Luis Obispo’s population, which in 2025 was around 50,363 residents (U.S. Census Bureau, n.d.). This proportion itself shows the general demographic trend within San Luis Obispo; that is, that most of the population is white rather than of Hispanic or Asian ancestry. In this way, differences in the presence of languages in public spaces may also reflect the community’s demographic composition. For that reason, it makes sense that we were unable to find Spanish frequently throughout San Luis Obispo."
           ]
         },
         {
           "id": "results-2",
-          "heading": "",
+          "heading": "Street signage",
           "paragraphs": [
             "Another aspect of our research project that influenced our results was the predominance of the symbolic function in street signage. For example, rather than finding signage that conveyed an idea or a type of instruction, most signage symbolized San Luis Obispo’s history. According to Encyclopaedia Britannica (n.d.), Mission San Luis Obispo was founded by Junípero Serra on September 1, 1772. This demonstrates that, during much of San Luis Obispo’s history, the city was populated by Spanish people, which gave rise to many Spanish street names throughout San Luis Obispo. For example, some of San Luis Obispo’s most popular street names, including Higuera, Santa Rosa, and Osos, translate directly into English. As mentioned previously, this represents San Luis Obispo’s history and symbolizes that Spanish settlers once modernized much of the city in which we live today. As mentioned in the research analysis, Landry and Bourhis (1997) explain how a street name identifies a place, a symbolic use. Landry and Bourhis (1997) also explain how a notice about services or instructions communicates another type of information, a functional use for the public. Therefore, although Spanish is very visible on San Luis Obispo’s streets, these signs do not inform or help Spanish speakers in the area today, since anyone can use those names to find their way without knowing Spanish, using the suggested pronunciation. Rather, this signage serves as a reminder of, or provides information about, the city’s history—that this area was founded by the Spanish. The popularity of historical signage contrasts with the lack of practical or translated messages in other public spaces."
           ]
         },
         {
           "id": "results-3",
-          "heading": "",
+          "heading": "Commercial signage",
           "paragraphs": [
             "Having analyzed the findings that focused on signage with a greater symbolic role, we will now discuss commercial signage throughout San Luis Obispo. As mentioned previously, the symbolic aspect of Spanish in San Luis Obispo is not only recorded through its historical context; the trend continues as businesses use Spanish to construct an identity rather than give specific instructions or communicate practical information. As we observed at local businesses such as Buen Día and La Esquina Taquería, Spanish appears only in the name, without influencing the menu, prices, or daily opening hours. This result relates directly to the information presented by Cipria and O’Rourke (2024), who indicate that restaurants reserve Spanish for symbolic reasons, while English is used to provide actual information. In the context of San Luis Obispo, these business names are linked to cultural authenticity while attracting tourists, without truly offering a bilingual function for Spanish speakers."
           ]
         },
         {
           "id": "results-4",
-          "heading": "",
+          "heading": "Scope and limitations",
           "paragraphs": [
             "One specific source of bias worth noting in our findings concerns the different areas analyzed and the scope of our sampling. We investigated areas with high population density in San Luis Obispo, focusing mainly on the Cal Poly campus and downtown San Luis Obispo. Although some Spanish signs were found in those areas, they appeared more frequently in street names. In general, this means our findings did not cover all of San Luis Obispo; however, they are a good indicator of how much Spanish is actually concentrated in the city’s signage. That said, there could be some bias in our results. For example, an important source of bias to understand—and one that could consequently have affected what we found—was not examining every area within San Luis Obispo. One might suppose that more industrial areas or areas with extensive construction could have more Spanish signage because of the need to give instructions in those workplaces. With linguistic diversity among workers, translated signs could be more common, and this is therefore something not reflected in our results."
           ]
