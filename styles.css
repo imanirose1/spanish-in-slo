@@ -28,3 +28,5 @@
 
 /* APA reference list: alphabetical entries with hanging indents. */
 .references{list-style:none;padding:0;margin:24px 0}.references li{padding-left:2em;text-indent:-2em;line-height:2;margin-bottom:18px}.results-source-link{border-top:1px solid var(--line);padding-top:24px}.research-body p{overflow-wrap:break-word}
+
+.results-body{max-width:850px;margin:0 auto}.results-body article{max-width:none}
